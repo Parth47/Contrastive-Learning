@@ -1,0 +1,14 @@
+pandas
+matplotlib
+datashader
+bokeh
+holoviews
+scikit-image
+colorcet
+torch
+torchvision
+accelerate
+scikit-learn
+umap-learn
+tqdm
+plotly
